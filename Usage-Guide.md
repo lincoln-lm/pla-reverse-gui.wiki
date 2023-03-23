@@ -61,7 +61,7 @@
 
         ![](./images/cmd-git-clone.png)
 
-4. Install the requirements to tun the program
+4. Install the requirements to run the program
 
     - ``python3 -m pip install --upgrade --force-reinstall -r requirements.txt``
 
