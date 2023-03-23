@@ -227,7 +227,7 @@
 
 10. Enter the current level and stats of the pokemon
 
-11. Level up the pokemon without gaining EVs and click ``Add Row`` to add the new information for the new level
+11. Level up the pokemon without gaining EVs and click ``Add Row`` to add the stats at its new level
 
 12. Click ``Calculate`` and the IV Calculator will narrow down the IVs as much as possible from the provided information
 
