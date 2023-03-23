@@ -10,6 +10,7 @@
 - pla-reverse-gui has the following requirements for usage:
 
     - Pokemon Home (subscription not required)
+
     - At least one other switch game that you can transfer PLA pokemon to
 
         - This may limit your possibilities of rng as if you cannot transfer a pokemon out to any games you have, you will not be able to use it to find seeds
@@ -224,15 +225,19 @@
 
 9. Click the ``Calculate IVs`` button for Pokemon 1
 
-10. Enter the level and stats of the pokemon, level it up without gaining EVs, enter the new level and stats, click ``Calculate`` to get the IV ranges
+10. Enter the current level and stats of the pokemon
 
-    - Repeat this process until all 6 ivs are narrowed down and it lets you click the confirm button
+11. Level up the pokemon without gaining EVs and click ``Add Row`` to add the new information for the new level
 
-        ![](./images/iv-calculator.png)
+12. Click ``Calculate`` and the IV Calculator will narrow down the IVs as much as possible from the provided information
 
-    - Do the same for Pokemon 2, so that you have the IVs of both pokemon
+13. Repeat this process of leveling up and adding info until all 6 IVs are entirely narrowed down
 
-11. With all of the fields filled out, we are done with Pokemon 1 and Pokemon 2 and can click the ``Compute Group Seed`` button
+    ![](./images/iv-calculator.png)
+
+14. Repeat from step 9 for Pokemon 2, in order to calculate the IVs of both pokemon
+
+15. With all of the fields filled out, we are done with Pokemon 1 and Pokemon 2 and can click the ``Compute Group Seed`` button
 
     ![](./images/seed-finder-done.png)
 
@@ -244,7 +249,7 @@
 
     - If there is an error at any point, verify all of your inputs
 
-12. If everything is successful, after the end of the search you will find your ``Group Seed``
+16. If everything is successful, after the end of the search you will find your ``Group Seed``
 
     ![](./images/console-done.png)
 
