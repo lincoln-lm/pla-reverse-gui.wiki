@@ -229,6 +229,8 @@
 
 11. Level up the pokemon without gaining EVs and click ``Add Row`` to add the stats at its new level
 
+    - Exp and/or rare candies are very useful for this purpose
+
 12. Click ``Calculate`` and the IV Calculator will narrow down the IVs as much as possible from the provided information
 
 13. Repeat this process of leveling up and adding info until all 6 IVs are entirely narrowed down
