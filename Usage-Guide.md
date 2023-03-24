@@ -41,6 +41,8 @@
 
     - ``python --version`` and ``git --version``
 
+        - Depending on your installation, you may need to write ``python3`` instead of ``python``
+
         ![](./images/cmd-version.png)
 
 
@@ -64,7 +66,9 @@
 
 4. Install the requirements to run the program
 
-    - ``python3 -m pip install --upgrade --force-reinstall -r requirements.txt``
+    - ``python -m pip install --upgrade --force-reinstall -r requirements.txt``
+
+        - Depending on your installation, you may need to write ``python3`` instead of ``python``
 
         - If you are familiar with python and rely on it for other applications, it may be smart to install the requirements in a virtualenv
 
@@ -78,7 +82,9 @@
 
 2. Run main.py to launch the GUI
 
-    - ``python3 ./main.py``
+    - ``python ./main.py``
+
+        - Depending on your installation, you may need to write ``python3`` instead of ``python``
 
         ![](./images/pla-reverse-gui-launch.png)
 
