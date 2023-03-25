@@ -185,7 +185,7 @@
 
         ![](./images/summary-multi-new-2.jpg)
 
-    - If the multi spawner only has two spawns, you can save here and continue to seed finding
+    - If the multi spawner only has two spawns (Spawn Count: 2-2), you can save here and continue to seed finding
 
 11. If the multi spawner has three spawns, reset without saving, despawn all three initial spawns, catch only Pokemon 1 and Pokemon 2 and save here
 
