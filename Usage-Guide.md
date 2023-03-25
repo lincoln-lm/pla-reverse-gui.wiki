@@ -187,7 +187,7 @@
 
     - If the multi spawner only has two spawns, you can save here and continue to seed finding
 
-    - If the multi spawner has three spawns, you may want to restart and only catch Pokemon 1 and Pokemon 2 to open up your potential choices of path to include those that start with 2
+11. If the multi spawner has three spawns, reset without saving, despawn all three initial spawns, catch only Pokemon 1 and Pokemon 2 and save here
 
 
 ### Seed finding
@@ -324,6 +324,8 @@
 
 
     - The first step in the path (2 in this instance) refers to the action taken when catching the pokemon used for seed calculation
+
+        - If you are using a 3-3 spawner and the first step is a 3, you need to despawn the pokemon you left after catching Pokemon 1 and Pokemon 2
 
     - The pokemon at each advance describes the new pokemon spawned after that action (during the selected time) and can be used to ensure you are still on path
 
