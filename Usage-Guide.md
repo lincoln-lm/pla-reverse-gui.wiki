@@ -25,11 +25,9 @@
 ### Installing Software Prerequisites
 
 
-1. Download and install ``Python 3.9 - 3.10.10`` from https://www.python.org/downloads/
+1. Download and install ``Python 3.9 - 3.12`` from https://www.python.org/downloads/
 
-    - **Python 3.11+ will (currently) not work**
-
-    ![](./images/python-download.png)
+    <!--![](./images/python-download.png)-->
 
     - Ensure python is added to path when installed
 
