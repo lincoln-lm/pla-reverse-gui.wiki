@@ -19,7 +19,7 @@
 
     - A computer with a GPU and the proper drivers installed
 
-        - In theory, any operating system should work, however Windows 10 has been the only environment currently tested
+        - In theory, any operating system should work
 
 
 ### Installing Software Prerequisites
